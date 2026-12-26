@@ -22,10 +22,10 @@
     "e2e:relay": "node scripts/e2e-relay.mjs"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.15",
-    "@types/node": "^24.0.0",
-    "playwright-core": "^1.63.0",
-    "typescript": "^7.0.2",
-    "vitest": "^5.0.3"
+    "@biomejs/biome": "^2.6.12",
+    "@types/node": "^24.19.5",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vitest": "^4.1.12"
   }
 }
